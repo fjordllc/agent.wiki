@@ -1,3 +1,11 @@
+## supabase のコマンドで消す方法
+
+```console
+npx supabase db reset
+```
+
+## docker の volume を消す方法
+
 supabaseのローカル環境を停止する。
 
 ```console
@@ -20,3 +28,5 @@ supabaseのローカル環境をスタートする。
 ```console
 npx supabase start
 ```
+
+
